@@ -10,21 +10,9 @@ function StudentCard({ student }) {
   return (
     <article className="student-card">
       <div className="student-card-top">
-        <div className="avatar-wrap">
-          <img
-            className="student-avatar"
-            src={student.image}
-            alt=""
-            loading="lazy"
-            onError={(event) => {
-              event.currentTarget.hidden = true;
-              event.currentTarget.nextElementSibling.hidden = false;
-            }}
-          />
-          <span className="avatar-fallback" hidden aria-hidden="true">
-            {getInitials(student.name)}
-          </span>
-        </div>
+        <span className="student-avatar" aria-hidden="true">
+          {getInitials(student.name)}
+        </span>
         <span className="student-id">{student.id}</span>
       </div>
 
@@ -36,8 +24,8 @@ function StudentCard({ student }) {
       </div>
 
       <div className="student-card-footer">
-        <span className="course-label">SPECIALIZATION</span>
         <span className="course-name">{student.course}</span>
+        <span className="student-city">{student.city}</span>
       </div>
     </article>
   );

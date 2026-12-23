@@ -13,7 +13,7 @@ function SearchBar({ value, onChange, onClear }) {
       <input
         aria-label="Search students by name or course"
         type="search"
-        placeholder="Search students by name or course..."
+        placeholder="Search by name or specialization"
         value={value}
         onChange={onChange}
       />

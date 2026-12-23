@@ -16,19 +16,13 @@ function App() {
 
   return (
     <div className="app-shell">
-      <Header studentCount={students.length} />
+      <Header />
       <main className="page-content">
         <section className="directory-intro" aria-labelledby="page-title">
-          <span className="eyebrow">
-            <span className="eyebrow-line" />
-            THE PEOPLE BEHIND THE PROGRESS
-          </span>
-          <h1 id="page-title">
-            Meet your <span>community.</span>
-          </h1>
+          <p className="eyebrow">ETHIOPIA</p>
+          <h1 id="page-title">Bootcamp student directory</h1>
           <p>
-            A directory of curious minds learning, building, and growing
-            together.
+            Meet the learners building their next chapter across Ethiopia.
           </p>
         </section>
 
@@ -36,15 +30,11 @@ function App() {
           <div className="directory-toolbar">
             <div className="directory-heading">
               <h2>All students</h2>
-              <span className="result-count">
-                {students.length} students
+              <span className="result-count" aria-live="polite">
+                {normalizedSearch
+                  ? `${filteredStudents.length} of ${students.length} students`
+                  : `${students.length} students`}
               </span>
-              {searchValue.trim() && (
-                <span className="match-count">
-                  {filteredStudents.length}{' '}
-                  {filteredStudents.length === 1 ? 'match' : 'matches'}
-                </span>
-              )}
             </div>
             <SearchBar
               value={searchValue}
@@ -60,8 +50,8 @@ function App() {
         </section>
       </main>
       <footer className="site-footer">
-        <span>Bootcamp Directory</span>
-        <span>Built for learners, by learners.</span>
+        <span>Ethiopia Bootcamp Directory</span>
+        <span>Fictional student profiles for demonstration.</span>
       </footer>
     </div>
   );

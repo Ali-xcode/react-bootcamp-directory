@@ -1,19 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-
 :root {
-  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   color: #17243b;
-  background: #f5f7fb;
+  background: #f4f6f9;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-optical-sizing: auto;
   font-weight: 400;
 
   --ink: #17243b;
-  --blue: #405de6;
-  --line: #e5eaf2;
+  --muted: #64748b;
+  --blue: #3156a6;
+  --line: #e1e6ee;
   --surface: #ffffff;
 }
 
@@ -25,9 +23,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  background:
-    radial-gradient(ellipse at 82% 0%, rgb(220 228 255 / 28%), transparent 34rem),
-    #f5f7fb;
+  background: #f4f6f9;
 }
 
 button,
@@ -46,5 +42,5 @@ a {
 
 ::selection {
   color: #fff;
-  background: #3867ed;
+  background: #3156a6;
 }
